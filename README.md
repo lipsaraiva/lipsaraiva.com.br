@@ -42,3 +42,5 @@ Sem data de publicação = rascunho; data futura = agendado. Rascunhos abrem par
 - PHP 8.3 com `pdo_sqlite`, `intl`, `mbstring`, `fileinfo`; Composer instalado.
 - Segredos só no `.env` do servidor (e-mail SMTP em `MAIL_*`). Depois de editar: `php artisan optimize`.
 - Backup: `database/database.sqlite` e `storage/app/public/`.
+
+
